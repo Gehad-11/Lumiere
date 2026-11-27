@@ -1,0 +1,6 @@
+{
+  "name": "Lumière — Smart Hotel Concierge & Operations",
+  "description": "End-to-end luxury hotel AI concierge, automated multi-agent guest request routing, department staff queue, and Duty Manager command center.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

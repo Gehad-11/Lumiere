@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 192 192" width="192" height="192">
+  <defs>
+    <linearGradient id="lumiereBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1E1742" />
+      <stop offset="55%" stop-color="#362870" />
+      <stop offset="100%" stop-color="#6D53C9" />
+    </linearGradient>
+    <linearGradient id="lumiereGold" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F6E3B4" />
+      <stop offset="100%" stop-color="#CFA55B" />
+    </linearGradient>
+  </defs>
+  <rect width="192" height="192" rx="40" fill="url(#lumiereBg)" />
+  <rect x="16" y="16" width="160" height="160" rx="28" fill="none" stroke="url(#lumiereGold)" stroke-width="3" stroke-opacity="0.65" />
+  <path d="M68 50h14v76h46v14H68V50z" fill="url(#lumiereGold)" />
+  <circle cx="132" cy="58" r="8" fill="#F6E3B4" />
+</svg>
